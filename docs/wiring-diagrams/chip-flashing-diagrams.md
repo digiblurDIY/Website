@@ -1,7 +1,7 @@
 ---
 title: Chip Flashing Diagrams
 description: Wiring diagrams for flashing Espressif and Beken Wi-Fi chips via serial USB, with form factor and pin-compatible module swap reference
-image: /img/diagrams/Chip Flashing - ESP8266-12F.png
+image: /img/diagrams/Chip%20Flashing%20-%20ESP8266-12F.png
 keywords: [esp8266, esp32, esp32-c3, bk7231n, beken, cb2s, cbu, esp-02s, esp-12f, flashing, wiring diagram, serial, usb, transplant, chip swap, realtek, rtl8710]
 ---
 
